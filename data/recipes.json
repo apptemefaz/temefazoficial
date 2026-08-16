@@ -1,0 +1,2601 @@
+{
+  "versao": 1,
+  "total": 69,
+  "receitas": [
+    {
+      "id": 1,
+      "nome": "Arroz de frigideira com ovos",
+      "categoria": "Almoço",
+      "ingredientes": [
+        "arroz cozido",
+        "ovo",
+        "cebola",
+        "tomate",
+        "queijo"
+      ],
+      "ingredientes_opcionais": [
+        "cheiro-verde"
+      ],
+      "modo_de_preparo": [
+        {
+          "titulo": "Prepare os ingredientes",
+          "texto": "Pique a cebola e o tomate em cubos pequenos."
+        },
+        {
+          "titulo": "Refogue",
+          "texto": "Aqueça óleo em uma frigideira e refogue a cebola até dourar."
+        },
+        {
+          "titulo": "Junte o arroz",
+          "texto": "Adicione o arroz cozido e o tomate, misturando bem."
+        },
+        {
+          "titulo": "Finalize com o ovo",
+          "texto": "Abra espaço no centro, quebre os ovos e mexa até cozinhar. Cubra com queijo ralado e sirva."
+        }
+      ],
+      "tempo_preparo": 10,
+      "tempo_cozimento": 15,
+      "temperatura_forno": null,
+      "rendimento": "2 porções",
+      "dificuldade": "fácil",
+      "tags": [
+        "econômica",
+        "poucos ingredientes",
+        "rápida",
+        "fim do mês"
+      ]
+    },
+    {
+      "id": 2,
+      "nome": "Arroz de forno simples",
+      "categoria": "Arroz",
+      "ingredientes": [
+        "arroz cozido",
+        "ovo",
+        "presunto",
+        "queijo",
+        "creme de leite",
+        "molho de tomate"
+      ],
+      "ingredientes_opcionais": [
+        "milho",
+        "ervilha"
+      ],
+      "modo_de_preparo": [
+        {
+          "titulo": "Misture a base",
+          "texto": "Em uma tigela, misture o arroz cozido com o molho de tomate e o creme de leite."
+        },
+        {
+          "titulo": "Monte",
+          "texto": "Coloque metade da mistura em um refratário, cubra com presunto e ovos cozidos picados."
+        },
+        {
+          "titulo": "Complete as camadas",
+          "texto": "Cubra com o restante do arroz e finalize com queijo ralado por cima."
+        },
+        {
+          "titulo": "Asse",
+          "texto": "Leve ao forno preaquecido até gratinar."
+        }
+      ],
+      "tempo_preparo": 15,
+      "tempo_cozimento": 25,
+      "temperatura_forno": 200,
+      "rendimento": "4 porções",
+      "dificuldade": "médio",
+      "tags": [
+        "econômica",
+        "fim do mês",
+        "receita de aproveitamento"
+      ]
+    },
+    {
+      "id": 3,
+      "nome": "Arroz com ovos e cebola",
+      "categoria": "Arroz",
+      "ingredientes": [
+        "arroz cozido",
+        "ovo",
+        "cebola",
+        "sal",
+        "óleo"
+      ],
+      "ingredientes_opcionais": [],
+      "modo_de_preparo": [
+        {
+          "titulo": "Refogue a cebola",
+          "texto": "Aqueça o óleo e doure a cebola picada."
+        },
+        {
+          "titulo": "Misture o arroz",
+          "texto": "Junte o arroz cozido e tempere com sal."
+        },
+        {
+          "titulo": "Adicione os ovos",
+          "texto": "Quebre os ovos por cima, mexa até cozinhar e sirva quente."
+        }
+      ],
+      "tempo_preparo": 5,
+      "tempo_cozimento": 10,
+      "temperatura_forno": null,
+      "rendimento": "2 porções",
+      "dificuldade": "fácil",
+      "tags": [
+        "econômica",
+        "poucos ingredientes",
+        "rápida",
+        "fim do mês"
+      ]
+    },
+    {
+      "id": 4,
+      "nome": "Feijão tropeiro simples",
+      "categoria": "Almoço",
+      "ingredientes": [
+        "feijão cozido",
+        "farinha de mandioca",
+        "ovo",
+        "cebola",
+        "alho",
+        "bacon"
+      ],
+      "ingredientes_opcionais": [
+        "cheiro-verde",
+        "couve"
+      ],
+      "modo_de_preparo": [
+        {
+          "titulo": "Refogue",
+          "texto": "Frite o bacon até dourar e reserve. No mesmo óleo, refogue alho e cebola."
+        },
+        {
+          "titulo": "Junte o feijão",
+          "texto": "Adicione o feijão cozido escorrido e misture bem."
+        },
+        {
+          "titulo": "Acrescente a farinha",
+          "texto": "Polvilhe a farinha de mandioca aos poucos, mexendo sempre."
+        },
+        {
+          "titulo": "Finalize",
+          "texto": "Junte o bacon e os ovos mexidos por cima. Sirva quente."
+        }
+      ],
+      "tempo_preparo": 15,
+      "tempo_cozimento": 20,
+      "temperatura_forno": null,
+      "rendimento": "4 porções",
+      "dificuldade": "médio",
+      "tags": [
+        "econômica",
+        "tradicional"
+      ]
+    },
+    {
+      "id": 5,
+      "nome": "Baião de dois simples",
+      "categoria": "Almoço",
+      "ingredientes": [
+        "arroz cozido",
+        "feijão cozido",
+        "cebola",
+        "alho",
+        "queijo"
+      ],
+      "ingredientes_opcionais": [
+        "linguiça",
+        "cheiro-verde"
+      ],
+      "modo_de_preparo": [
+        {
+          "titulo": "Refogue",
+          "texto": "Doure alho e cebola em um fio de óleo."
+        },
+        {
+          "titulo": "Misture",
+          "texto": "Junte o arroz e o feijão já cozidos, mexendo até incorporar."
+        },
+        {
+          "titulo": "Finalize",
+          "texto": "Polvilhe queijo ralado por cima e sirva quente."
+        }
+      ],
+      "tempo_preparo": 10,
+      "tempo_cozimento": 10,
+      "temperatura_forno": null,
+      "rendimento": "3 porções",
+      "dificuldade": "fácil",
+      "tags": [
+        "econômica",
+        "fim do mês",
+        "receita de aproveitamento"
+      ]
+    },
+    {
+      "id": 6,
+      "nome": "Arroz carreteiro simples",
+      "categoria": "Almoço",
+      "ingredientes": [
+        "arroz",
+        "carne moída",
+        "cebola",
+        "alho",
+        "tomate",
+        "molho de tomate"
+      ],
+      "ingredientes_opcionais": [
+        "pimentão",
+        "cheiro-verde"
+      ],
+      "modo_de_preparo": [
+        {
+          "titulo": "Refogue a carne",
+          "texto": "Doure a carne moída com alho e cebola."
+        },
+        {
+          "titulo": "Adicione o tomate",
+          "texto": "Junte o tomate e o molho de tomate, cozinhando por alguns minutos."
+        },
+        {
+          "titulo": "Cozinhe o arroz",
+          "texto": "Acrescente o arroz cru e água quente, tampe e cozinhe até secar."
+        }
+      ],
+      "tempo_preparo": 15,
+      "tempo_cozimento": 25,
+      "temperatura_forno": null,
+      "rendimento": "4 porções",
+      "dificuldade": "médio",
+      "tags": [
+        "econômica"
+      ]
+    },
+    {
+      "id": 7,
+      "nome": "Ovo frito com arroz e feijão",
+      "categoria": "Almoço",
+      "ingredientes": [
+        "arroz cozido",
+        "feijão cozido",
+        "ovo",
+        "óleo",
+        "sal"
+      ],
+      "ingredientes_opcionais": [],
+      "modo_de_preparo": [
+        {
+          "titulo": "Frite o ovo",
+          "texto": "Aqueça o óleo em uma frigideira e frite o ovo até o ponto desejado."
+        },
+        {
+          "titulo": "Monte o prato",
+          "texto": "Sirva o ovo sobre o arroz e o feijão já aquecidos."
+        }
+      ],
+      "tempo_preparo": 5,
+      "tempo_cozimento": 5,
+      "temperatura_forno": null,
+      "rendimento": "1 porção",
+      "dificuldade": "fácil",
+      "tags": [
+        "econômica",
+        "poucos ingredientes",
+        "rápida",
+        "fim do mês"
+      ]
+    },
+    {
+      "id": 8,
+      "nome": "Macarrão alho e óleo",
+      "categoria": "Massas",
+      "ingredientes": [
+        "macarrão",
+        "alho",
+        "azeite",
+        "sal"
+      ],
+      "ingredientes_opcionais": [
+        "pimenta-do-reino",
+        "cheiro-verde",
+        "queijo ralado"
+      ],
+      "modo_de_preparo": [
+        {
+          "titulo": "Cozinhe a massa",
+          "texto": "Cozinhe o macarrão em água fervente com sal até ficar al dente."
+        },
+        {
+          "titulo": "Prepare o alho",
+          "texto": "Enquanto isso, doure o alho fatiado no azeite em fogo baixo."
+        },
+        {
+          "titulo": "Misture",
+          "texto": "Escorra a massa e misture ao azeite com alho. Finalize com queijo ralado se desejar."
+        }
+      ],
+      "tempo_preparo": 5,
+      "tempo_cozimento": 15,
+      "temperatura_forno": null,
+      "rendimento": "2 porções",
+      "dificuldade": "fácil",
+      "tags": [
+        "econômica",
+        "poucos ingredientes",
+        "rápida",
+        "fim do mês"
+      ]
+    },
+    {
+      "id": 9,
+      "nome": "Macarrão com molho de tomate",
+      "categoria": "Massas",
+      "ingredientes": [
+        "macarrão",
+        "molho de tomate",
+        "cebola",
+        "alho",
+        "azeite"
+      ],
+      "ingredientes_opcionais": [
+        "queijo ralado",
+        "orégano"
+      ],
+      "modo_de_preparo": [
+        {
+          "titulo": "Cozinhe a massa",
+          "texto": "Cozinhe o macarrão em água fervente com sal."
+        },
+        {
+          "titulo": "Prepare o molho",
+          "texto": "Refogue cebola e alho no azeite, junte o molho de tomate e deixe apurar."
+        },
+        {
+          "titulo": "Finalize",
+          "texto": "Misture a massa escorrida ao molho e sirva com queijo ralado."
+        }
+      ],
+      "tempo_preparo": 10,
+      "tempo_cozimento": 15,
+      "temperatura_forno": null,
+      "rendimento": "3 porções",
+      "dificuldade": "fácil",
+      "tags": [
+        "econômica",
+        "rápida",
+        "fim do mês"
+      ]
+    },
+    {
+      "id": 10,
+      "nome": "Macarrão com ovo e queijo",
+      "categoria": "Massas",
+      "ingredientes": [
+        "macarrão",
+        "ovo",
+        "queijo",
+        "manteiga"
+      ],
+      "ingredientes_opcionais": [
+        "cheiro-verde",
+        "pimenta-do-reino"
+      ],
+      "modo_de_preparo": [
+        {
+          "titulo": "Cozinhe a massa",
+          "texto": "Cozinhe o macarrão em água com sal até ficar al dente e escorra."
+        },
+        {
+          "titulo": "Misture",
+          "texto": "Ainda quente, misture a manteiga e os ovos batidos, mexendo rápido para não talhar."
+        },
+        {
+          "titulo": "Finalize",
+          "texto": "Adicione o queijo ralado e sirva imediatamente."
+        }
+      ],
+      "tempo_preparo": 5,
+      "tempo_cozimento": 15,
+      "temperatura_forno": null,
+      "rendimento": "2 porções",
+      "dificuldade": "fácil",
+      "tags": [
+        "econômica",
+        "poucos ingredientes",
+        "rápida",
+        "fim do mês"
+      ]
+    },
+    {
+      "id": 11,
+      "nome": "Macarrão com atum",
+      "categoria": "Massas",
+      "ingredientes": [
+        "macarrão",
+        "atum",
+        "molho de tomate",
+        "cebola",
+        "alho"
+      ],
+      "ingredientes_opcionais": [
+        "azeitona",
+        "queijo ralado"
+      ],
+      "modo_de_preparo": [
+        {
+          "titulo": "Cozinhe a massa",
+          "texto": "Cozinhe o macarrão em água fervente com sal."
+        },
+        {
+          "titulo": "Prepare o molho",
+          "texto": "Refogue cebola e alho, junte o molho de tomate e o atum escorrido."
+        },
+        {
+          "titulo": "Finalize",
+          "texto": "Misture a massa ao molho e sirva quente."
+        }
+      ],
+      "tempo_preparo": 10,
+      "tempo_cozimento": 15,
+      "temperatura_forno": null,
+      "rendimento": "3 porções",
+      "dificuldade": "fácil",
+      "tags": [
+        "econômica",
+        "rápida"
+      ]
+    },
+    {
+      "id": 12,
+      "nome": "Nhoque de batata simples",
+      "categoria": "Massas",
+      "ingredientes": [
+        "batata",
+        "farinha de trigo",
+        "ovo",
+        "sal"
+      ],
+      "ingredientes_opcionais": [
+        "queijo ralado",
+        "molho de tomate"
+      ],
+      "modo_de_preparo": [
+        {
+          "titulo": "Cozinhe a batata",
+          "texto": "Cozinhe as batatas até ficarem macias e amasse ainda quentes."
+        },
+        {
+          "titulo": "Faça a massa",
+          "texto": "Misture a batata com farinha, ovo e sal até formar uma massa lisa."
+        },
+        {
+          "titulo": "Modele",
+          "texto": "Faça rolinhos e corte pequenos pedaços, passando o garfo se desejar."
+        },
+        {
+          "titulo": "Cozinhe",
+          "texto": "Cozinhe em água fervente até os nhoques subirem à superfície. Sirva com molho."
+        }
+      ],
+      "tempo_preparo": 25,
+      "tempo_cozimento": 10,
+      "temperatura_forno": null,
+      "rendimento": "4 porções",
+      "dificuldade": "médio",
+      "tags": [
+        "econômica",
+        "receita de aproveitamento"
+      ]
+    },
+    {
+      "id": 13,
+      "nome": "Talharim com molho branco simples",
+      "categoria": "Massas",
+      "ingredientes": [
+        "macarrão",
+        "leite",
+        "farinha de trigo",
+        "manteiga",
+        "queijo ralado"
+      ],
+      "ingredientes_opcionais": [
+        "noz-moscada"
+      ],
+      "modo_de_preparo": [
+        {
+          "titulo": "Cozinhe a massa",
+          "texto": "Cozinhe o macarrão em água com sal e escorra."
+        },
+        {
+          "titulo": "Prepare o molho",
+          "texto": "Derreta a manteiga, junte a farinha e mexa. Adicione o leite aos poucos até engrossar."
+        },
+        {
+          "titulo": "Finalize",
+          "texto": "Misture o queijo ralado ao molho e sirva sobre a massa."
+        }
+      ],
+      "tempo_preparo": 10,
+      "tempo_cozimento": 15,
+      "temperatura_forno": null,
+      "rendimento": "3 porções",
+      "dificuldade": "médio",
+      "tags": [
+        "econômica"
+      ]
+    },
+    {
+      "id": 14,
+      "nome": "Omelete simples",
+      "categoria": "Café da manhã",
+      "ingredientes": [
+        "ovo",
+        "sal",
+        "óleo"
+      ],
+      "ingredientes_opcionais": [
+        "queijo",
+        "presunto",
+        "cebola",
+        "tomate",
+        "cheiro-verde"
+      ],
+      "modo_de_preparo": [
+        {
+          "titulo": "Bata os ovos",
+          "texto": "Bata os ovos com uma pitada de sal."
+        },
+        {
+          "titulo": "Frite",
+          "texto": "Aqueça o óleo em uma frigideira e despeje os ovos batidos."
+        },
+        {
+          "titulo": "Finalize",
+          "texto": "Deixe firmar, dobre ao meio e sirva quente."
+        }
+      ],
+      "tempo_preparo": 5,
+      "tempo_cozimento": 5,
+      "temperatura_forno": null,
+      "rendimento": "1 porção",
+      "dificuldade": "fácil",
+      "tags": [
+        "econômica",
+        "poucos ingredientes",
+        "rápida",
+        "fim do mês"
+      ]
+    },
+    {
+      "id": 15,
+      "nome": "Omelete de queijo e presunto",
+      "categoria": "Café da manhã",
+      "ingredientes": [
+        "ovo",
+        "queijo",
+        "presunto",
+        "sal",
+        "óleo"
+      ],
+      "ingredientes_opcionais": [
+        "cheiro-verde"
+      ],
+      "modo_de_preparo": [
+        {
+          "titulo": "Bata os ovos",
+          "texto": "Bata os ovos com sal."
+        },
+        {
+          "titulo": "Frite",
+          "texto": "Despeje na frigideira quente com óleo."
+        },
+        {
+          "titulo": "Recheie",
+          "texto": "Adicione queijo e presunto picados sobre metade da omelete."
+        },
+        {
+          "titulo": "Finalize",
+          "texto": "Dobre ao meio e deixe derreter o queijo antes de servir."
+        }
+      ],
+      "tempo_preparo": 5,
+      "tempo_cozimento": 8,
+      "temperatura_forno": null,
+      "rendimento": "1 porção",
+      "dificuldade": "fácil",
+      "tags": [
+        "rápida"
+      ]
+    },
+    {
+      "id": 16,
+      "nome": "Pão na chapa",
+      "categoria": "Café da manhã",
+      "ingredientes": [
+        "pão",
+        "manteiga"
+      ],
+      "ingredientes_opcionais": [],
+      "modo_de_preparo": [
+        {
+          "titulo": "Corte o pão",
+          "texto": "Corte o pão ao meio e passe manteiga."
+        },
+        {
+          "titulo": "Aqueça",
+          "texto": "Leve à chapa ou frigideira quente até dourar."
+        }
+      ],
+      "tempo_preparo": 3,
+      "tempo_cozimento": 5,
+      "temperatura_forno": null,
+      "rendimento": "1 porção",
+      "dificuldade": "fácil",
+      "tags": [
+        "econômica",
+        "poucos ingredientes",
+        "rápida",
+        "fim do mês"
+      ]
+    },
+    {
+      "id": 17,
+      "nome": "Tapioca simples",
+      "categoria": "Café da manhã",
+      "ingredientes": [
+        "polvilho"
+      ],
+      "ingredientes_opcionais": [
+        "queijo",
+        "presunto",
+        "coco ralado",
+        "leite condensado"
+      ],
+      "modo_de_preparo": [
+        {
+          "titulo": "Umedeça o polvilho",
+          "texto": "Peneire o polvilho sobre a frigideira quente formando uma camada fina."
+        },
+        {
+          "titulo": "Cozinhe",
+          "texto": "Deixe firmar por cerca de 1 minuto até formar a massa."
+        },
+        {
+          "titulo": "Recheie",
+          "texto": "Vire a tapioca, adicione o recheio de sua preferência e dobre ao meio."
+        }
+      ],
+      "tempo_preparo": 5,
+      "tempo_cozimento": 5,
+      "temperatura_forno": null,
+      "rendimento": "1 porção",
+      "dificuldade": "fácil",
+      "tags": [
+        "econômica",
+        "poucos ingredientes",
+        "rápida",
+        "fim do mês"
+      ]
+    },
+    {
+      "id": 18,
+      "nome": "Cuscuz nordestino simples",
+      "categoria": "Café da manhã",
+      "ingredientes": [
+        "fubá",
+        "sal",
+        "água"
+      ],
+      "ingredientes_opcionais": [
+        "ovo",
+        "queijo coalho",
+        "manteiga"
+      ],
+      "modo_de_preparo": [
+        {
+          "titulo": "Hidrate o fubá",
+          "texto": "Umedeça o fubá com água e sal até ficar úmido, sem encharcar."
+        },
+        {
+          "titulo": "Cozinhe no vapor",
+          "texto": "Coloque em uma cuscuzeira ou peneira sobre água fervente e cozinhe no vapor."
+        },
+        {
+          "titulo": "Desenforme",
+          "texto": "Desenforme ainda quente e sirva com manteiga."
+        }
+      ],
+      "tempo_preparo": 10,
+      "tempo_cozimento": 20,
+      "temperatura_forno": null,
+      "rendimento": "3 porções",
+      "dificuldade": "fácil",
+      "tags": [
+        "econômica",
+        "fim do mês"
+      ]
+    },
+    {
+      "id": 19,
+      "nome": "Pão com ovo",
+      "categoria": "Lanches",
+      "ingredientes": [
+        "pão",
+        "ovo",
+        "manteiga",
+        "sal"
+      ],
+      "ingredientes_opcionais": [],
+      "modo_de_preparo": [
+        {
+          "titulo": "Frite o ovo",
+          "texto": "Frite o ovo em uma frigideira com um pouco de manteiga."
+        },
+        {
+          "titulo": "Monte",
+          "texto": "Coloque o ovo dentro do pão cortado ao meio."
+        }
+      ],
+      "tempo_preparo": 5,
+      "tempo_cozimento": 5,
+      "temperatura_forno": null,
+      "rendimento": "1 porção",
+      "dificuldade": "fácil",
+      "tags": [
+        "econômica",
+        "poucos ingredientes",
+        "rápida",
+        "fim do mês"
+      ]
+    },
+    {
+      "id": 20,
+      "nome": "Sanduíche de queijo e presunto",
+      "categoria": "Lanches",
+      "ingredientes": [
+        "pão de forma",
+        "queijo",
+        "presunto",
+        "manteiga"
+      ],
+      "ingredientes_opcionais": [
+        "tomate",
+        "alface"
+      ],
+      "modo_de_preparo": [
+        {
+          "titulo": "Monte",
+          "texto": "Monte o sanduíche com queijo e presunto entre as fatias de pão."
+        },
+        {
+          "titulo": "Grelhe",
+          "texto": "Passe manteiga por fora e leve à frigideira quente até dourar dos dois lados."
+        }
+      ],
+      "tempo_preparo": 5,
+      "tempo_cozimento": 8,
+      "temperatura_forno": null,
+      "rendimento": "1 porção",
+      "dificuldade": "fácil",
+      "tags": [
+        "rápida"
+      ]
+    },
+    {
+      "id": 21,
+      "nome": "Panqueca salgada simples",
+      "categoria": "Lanches",
+      "ingredientes": [
+        "farinha de trigo",
+        "ovo",
+        "leite",
+        "queijo",
+        "presunto"
+      ],
+      "ingredientes_opcionais": [
+        "molho de tomate"
+      ],
+      "modo_de_preparo": [
+        {
+          "titulo": "Faça a massa",
+          "texto": "Bata farinha, ovo e leite até formar um creme liso."
+        },
+        {
+          "titulo": "Frite os discos",
+          "texto": "Despeje pequenas porções em frigideira quente untada, formando discos finos."
+        },
+        {
+          "titulo": "Recheie",
+          "texto": "Recheie cada disco com queijo e presunto e enrole."
+        },
+        {
+          "titulo": "Finalize",
+          "texto": "Se desejar, cubra com molho de tomate e aqueça no forno."
+        }
+      ],
+      "tempo_preparo": 15,
+      "tempo_cozimento": 15,
+      "temperatura_forno": 180,
+      "rendimento": "4 porções",
+      "dificuldade": "médio",
+      "tags": [
+        "receita de aproveitamento"
+      ]
+    },
+    {
+      "id": 22,
+      "nome": "Crepioca simples",
+      "categoria": "Café da manhã",
+      "ingredientes": [
+        "ovo",
+        "polvilho"
+      ],
+      "ingredientes_opcionais": [
+        "queijo",
+        "presunto"
+      ],
+      "modo_de_preparo": [
+        {
+          "titulo": "Bata a massa",
+          "texto": "Bata o ovo com o polvilho até formar um creme homogêneo."
+        },
+        {
+          "titulo": "Frite",
+          "texto": "Despeje na frigideira quente untada e deixe firmar dos dois lados."
+        },
+        {
+          "titulo": "Recheie",
+          "texto": "Recheie a gosto e dobre ao meio."
+        }
+      ],
+      "tempo_preparo": 5,
+      "tempo_cozimento": 8,
+      "temperatura_forno": null,
+      "rendimento": "1 porção",
+      "dificuldade": "fácil",
+      "tags": [
+        "econômica",
+        "poucos ingredientes",
+        "rápida"
+      ]
+    },
+    {
+      "id": 23,
+      "nome": "Batata frita simples",
+      "categoria": "Batatas",
+      "ingredientes": [
+        "batata",
+        "óleo",
+        "sal"
+      ],
+      "ingredientes_opcionais": [],
+      "modo_de_preparo": [
+        {
+          "titulo": "Corte",
+          "texto": "Corte as batatas em palitos e seque bem com um pano."
+        },
+        {
+          "titulo": "Frite",
+          "texto": "Frite em óleo quente até dourar."
+        },
+        {
+          "titulo": "Tempere",
+          "texto": "Escorra em papel toalha e tempere com sal."
+        }
+      ],
+      "tempo_preparo": 10,
+      "tempo_cozimento": 15,
+      "temperatura_forno": null,
+      "rendimento": "2 porções",
+      "dificuldade": "fácil",
+      "tags": [
+        "econômica",
+        "poucos ingredientes",
+        "fim do mês"
+      ]
+    },
+    {
+      "id": 24,
+      "nome": "Purê de batata simples",
+      "categoria": "Batatas",
+      "ingredientes": [
+        "batata",
+        "leite",
+        "manteiga",
+        "sal"
+      ],
+      "ingredientes_opcionais": [
+        "queijo ralado",
+        "noz-moscada"
+      ],
+      "modo_de_preparo": [
+        {
+          "titulo": "Cozinhe",
+          "texto": "Cozinhe as batatas até ficarem bem macias e amasse."
+        },
+        {
+          "titulo": "Finalize",
+          "texto": "Misture leite, manteiga e sal aos poucos até obter um purê cremoso."
+        }
+      ],
+      "tempo_preparo": 10,
+      "tempo_cozimento": 20,
+      "temperatura_forno": null,
+      "rendimento": "3 porções",
+      "dificuldade": "fácil",
+      "tags": [
+        "econômica",
+        "fim do mês"
+      ]
+    },
+    {
+      "id": 25,
+      "nome": "Batata rústica assada",
+      "categoria": "Batatas",
+      "ingredientes": [
+        "batata",
+        "azeite",
+        "sal",
+        "alho"
+      ],
+      "ingredientes_opcionais": [
+        "orégano",
+        "páprica"
+      ],
+      "modo_de_preparo": [
+        {
+          "titulo": "Corte",
+          "texto": "Corte as batatas em gomos e tempere com azeite, sal e alho picado."
+        },
+        {
+          "titulo": "Asse",
+          "texto": "Distribua em uma assadeira e leve ao forno até dourar, virando na metade do tempo."
+        }
+      ],
+      "tempo_preparo": 10,
+      "tempo_cozimento": 35,
+      "temperatura_forno": 200,
+      "rendimento": "3 porções",
+      "dificuldade": "fácil",
+      "tags": [
+        "econômica",
+        "fim do mês"
+      ]
+    },
+    {
+      "id": 26,
+      "nome": "Frango grelhado simples",
+      "categoria": "Frango",
+      "ingredientes": [
+        "peito de frango",
+        "sal",
+        "alho",
+        "óleo"
+      ],
+      "ingredientes_opcionais": [
+        "limão",
+        "páprica"
+      ],
+      "modo_de_preparo": [
+        {
+          "titulo": "Tempere",
+          "texto": "Tempere o frango com sal e alho amassado."
+        },
+        {
+          "titulo": "Grelhe",
+          "texto": "Grelhe em frigideira quente com um fio de óleo até dourar dos dois lados e cozinhar por dentro."
+        }
+      ],
+      "tempo_preparo": 10,
+      "tempo_cozimento": 15,
+      "temperatura_forno": null,
+      "rendimento": "2 porções",
+      "dificuldade": "fácil",
+      "tags": [
+        "econômica",
+        "rápida"
+      ]
+    },
+    {
+      "id": 27,
+      "nome": "Frango ao molho simples",
+      "categoria": "Frango",
+      "ingredientes": [
+        "peito de frango",
+        "cebola",
+        "alho",
+        "molho de tomate"
+      ],
+      "ingredientes_opcionais": [
+        "pimentão",
+        "cheiro-verde"
+      ],
+      "modo_de_preparo": [
+        {
+          "titulo": "Refogue",
+          "texto": "Doure o frango em pedaços com alho e cebola."
+        },
+        {
+          "titulo": "Cozinhe",
+          "texto": "Junte o molho de tomate e um pouco de água, cozinhando até o molho encorpar."
+        }
+      ],
+      "tempo_preparo": 10,
+      "tempo_cozimento": 25,
+      "temperatura_forno": null,
+      "rendimento": "3 porções",
+      "dificuldade": "fácil",
+      "tags": [
+        "econômica"
+      ]
+    },
+    {
+      "id": 28,
+      "nome": "Coxinha de forno simples",
+      "categoria": "Frango",
+      "ingredientes": [
+        "frango cozido desfiado",
+        "farinha de trigo",
+        "leite",
+        "caldo de galinha"
+      ],
+      "ingredientes_opcionais": [
+        "queijo"
+      ],
+      "modo_de_preparo": [
+        {
+          "titulo": "Prepare a massa",
+          "texto": "Ferva o leite com o caldo de galinha e junte a farinha, mexendo até desgrudar da panela."
+        },
+        {
+          "titulo": "Modele",
+          "texto": "Recheie porções da massa com o frango desfiado e modele em formato de coxinha."
+        },
+        {
+          "titulo": "Asse",
+          "texto": "Leve ao forno preaquecido até dourar."
+        }
+      ],
+      "tempo_preparo": 30,
+      "tempo_cozimento": 25,
+      "temperatura_forno": 200,
+      "rendimento": "12 unidades",
+      "dificuldade": "médio",
+      "tags": [
+        "receita de aproveitamento"
+      ]
+    },
+    {
+      "id": 29,
+      "nome": "Carne moída com legumes",
+      "categoria": "Carnes",
+      "ingredientes": [
+        "carne moída",
+        "cebola",
+        "alho",
+        "cenoura",
+        "batata"
+      ],
+      "ingredientes_opcionais": [
+        "ervilha",
+        "molho de tomate"
+      ],
+      "modo_de_preparo": [
+        {
+          "titulo": "Refogue",
+          "texto": "Doure a carne moída com alho e cebola."
+        },
+        {
+          "titulo": "Adicione os legumes",
+          "texto": "Junte a cenoura e a batata em cubos e cozinhe com um pouco de água."
+        },
+        {
+          "titulo": "Finalize",
+          "texto": "Tempere a gosto e cozinhe até os legumes ficarem macios."
+        }
+      ],
+      "tempo_preparo": 15,
+      "tempo_cozimento": 25,
+      "temperatura_forno": null,
+      "rendimento": "4 porções",
+      "dificuldade": "médio",
+      "tags": [
+        "econômica"
+      ]
+    },
+    {
+      "id": 30,
+      "nome": "Bife acebolado simples",
+      "categoria": "Carnes",
+      "ingredientes": [
+        "carne bovina em bifes",
+        "cebola",
+        "sal",
+        "óleo"
+      ],
+      "ingredientes_opcionais": [
+        "alho"
+      ],
+      "modo_de_preparo": [
+        {
+          "titulo": "Tempere",
+          "texto": "Tempere os bifes com sal."
+        },
+        {
+          "titulo": "Frite",
+          "texto": "Grelhe em frigideira quente com óleo até o ponto desejado e reserve."
+        },
+        {
+          "titulo": "Refogue a cebola",
+          "texto": "Na mesma frigideira, refogue a cebola em fatias até dourar e sirva sobre a carne."
+        }
+      ],
+      "tempo_preparo": 10,
+      "tempo_cozimento": 15,
+      "temperatura_forno": null,
+      "rendimento": "2 porções",
+      "dificuldade": "fácil",
+      "tags": [
+        "econômica",
+        "rápida"
+      ]
+    },
+    {
+      "id": 31,
+      "nome": "Sardinha refogada com arroz",
+      "categoria": "Peixes",
+      "ingredientes": [
+        "sardinha",
+        "cebola",
+        "tomate",
+        "arroz cozido"
+      ],
+      "ingredientes_opcionais": [
+        "cheiro-verde",
+        "alho"
+      ],
+      "modo_de_preparo": [
+        {
+          "titulo": "Refogue",
+          "texto": "Refogue cebola e tomate em um fio de óleo."
+        },
+        {
+          "titulo": "Junte a sardinha",
+          "texto": "Adicione a sardinha escorrida e desfie levemente, cozinhando por alguns minutos."
+        },
+        {
+          "titulo": "Sirva",
+          "texto": "Acompanhe com arroz cozido."
+        }
+      ],
+      "tempo_preparo": 10,
+      "tempo_cozimento": 15,
+      "temperatura_forno": null,
+      "rendimento": "2 porções",
+      "dificuldade": "fácil",
+      "tags": [
+        "econômica",
+        "poucos ingredientes",
+        "fim do mês"
+      ]
+    },
+    {
+      "id": 32,
+      "nome": "Atum com macarrão e milho",
+      "categoria": "Peixes",
+      "ingredientes": [
+        "atum",
+        "macarrão",
+        "milho",
+        "molho de tomate"
+      ],
+      "ingredientes_opcionais": [
+        "ervilha",
+        "queijo ralado"
+      ],
+      "modo_de_preparo": [
+        {
+          "titulo": "Cozinhe a massa",
+          "texto": "Cozinhe o macarrão em água com sal e escorra."
+        },
+        {
+          "titulo": "Misture",
+          "texto": "Em uma panela, misture o atum, o milho e o molho de tomate, aquecendo bem."
+        },
+        {
+          "titulo": "Finalize",
+          "texto": "Junte a massa ao molho e sirva."
+        }
+      ],
+      "tempo_preparo": 10,
+      "tempo_cozimento": 15,
+      "temperatura_forno": null,
+      "rendimento": "3 porções",
+      "dificuldade": "fácil",
+      "tags": [
+        "econômica",
+        "rápida",
+        "fim do mês"
+      ]
+    },
+    {
+      "id": 33,
+      "nome": "Panqueca de aveia simples",
+      "categoria": "Receitas rápidas",
+      "ingredientes": [
+        "aveia",
+        "ovo",
+        "banana"
+      ],
+      "ingredientes_opcionais": [
+        "canela",
+        "mel"
+      ],
+      "modo_de_preparo": [
+        {
+          "titulo": "Bata",
+          "texto": "Bata todos os ingredientes até formar um creme homogêneo."
+        },
+        {
+          "titulo": "Frite",
+          "texto": "Despeje porções em frigideira quente untada e doure dos dois lados."
+        }
+      ],
+      "tempo_preparo": 5,
+      "tempo_cozimento": 10,
+      "temperatura_forno": null,
+      "rendimento": "2 porções",
+      "dificuldade": "fácil",
+      "tags": [
+        "poucos ingredientes",
+        "rápida",
+        "econômica"
+      ]
+    },
+    {
+      "id": 34,
+      "nome": "Bolinho de arroz",
+      "categoria": "Receitas rápidas",
+      "ingredientes": [
+        "arroz cozido",
+        "ovo",
+        "farinha de trigo",
+        "queijo ralado"
+      ],
+      "ingredientes_opcionais": [
+        "cheiro-verde"
+      ],
+      "modo_de_preparo": [
+        {
+          "titulo": "Misture",
+          "texto": "Misture o arroz cozido com ovo, farinha e queijo até formar uma massa que desgrude das mãos."
+        },
+        {
+          "titulo": "Modele",
+          "texto": "Faça bolinhas pequenas."
+        },
+        {
+          "titulo": "Frite",
+          "texto": "Frite em óleo quente até dourar por igual."
+        }
+      ],
+      "tempo_preparo": 10,
+      "tempo_cozimento": 10,
+      "temperatura_forno": null,
+      "rendimento": "12 unidades",
+      "dificuldade": "fácil",
+      "tags": [
+        "econômica",
+        "receita de aproveitamento",
+        "poucos ingredientes"
+      ]
+    },
+    {
+      "id": 35,
+      "nome": "Bolinho de chuva salgado",
+      "categoria": "Receitas rápidas",
+      "ingredientes": [
+        "farinha de trigo",
+        "ovo",
+        "leite",
+        "sal",
+        "fermento"
+      ],
+      "ingredientes_opcionais": [
+        "cheiro-verde",
+        "queijo"
+      ],
+      "modo_de_preparo": [
+        {
+          "titulo": "Misture",
+          "texto": "Misture todos os ingredientes até formar uma massa grossa."
+        },
+        {
+          "titulo": "Frite",
+          "texto": "Colheradas da massa devem ser fritas em óleo quente até dourar."
+        }
+      ],
+      "tempo_preparo": 10,
+      "tempo_cozimento": 10,
+      "temperatura_forno": null,
+      "rendimento": "15 unidades",
+      "dificuldade": "fácil",
+      "tags": [
+        "econômica",
+        "poucos ingredientes",
+        "fim do mês"
+      ]
+    },
+    {
+      "id": 36,
+      "nome": "Omelete de forno com legumes",
+      "categoria": "Receitas rápidas",
+      "ingredientes": [
+        "ovo",
+        "cenoura",
+        "cebola",
+        "queijo"
+      ],
+      "ingredientes_opcionais": [
+        "ervilha",
+        "milho"
+      ],
+      "modo_de_preparo": [
+        {
+          "titulo": "Bata os ovos",
+          "texto": "Bata os ovos e misture os legumes picados."
+        },
+        {
+          "titulo": "Asse",
+          "texto": "Despeje em um refratário untado e leve ao forno até firmar e dourar por cima."
+        }
+      ],
+      "tempo_preparo": 10,
+      "tempo_cozimento": 25,
+      "temperatura_forno": 190,
+      "rendimento": "3 porções",
+      "dificuldade": "fácil",
+      "tags": [
+        "econômica",
+        "fim do mês"
+      ]
+    },
+    {
+      "id": 37,
+      "nome": "Sopa de legumes simples",
+      "categoria": "Receitas rápidas",
+      "ingredientes": [
+        "batata",
+        "cenoura",
+        "cebola",
+        "caldo de galinha"
+      ],
+      "ingredientes_opcionais": [
+        "macarrão",
+        "abobrinha"
+      ],
+      "modo_de_preparo": [
+        {
+          "titulo": "Refogue",
+          "texto": "Refogue a cebola em um fio de óleo."
+        },
+        {
+          "titulo": "Cozinhe",
+          "texto": "Junte os demais legumes picados, água e o caldo de galinha."
+        },
+        {
+          "titulo": "Finalize",
+          "texto": "Cozinhe até os legumes ficarem macios e ajuste o sal."
+        }
+      ],
+      "tempo_preparo": 10,
+      "tempo_cozimento": 25,
+      "temperatura_forno": null,
+      "rendimento": "4 porções",
+      "dificuldade": "fácil",
+      "tags": [
+        "econômica",
+        "fim do mês"
+      ]
+    },
+    {
+      "id": 38,
+      "nome": "Farofa simples",
+      "categoria": "Receitas rápidas",
+      "ingredientes": [
+        "farinha de mandioca",
+        "cebola",
+        "manteiga"
+      ],
+      "ingredientes_opcionais": [
+        "ovo",
+        "bacon",
+        "cheiro-verde"
+      ],
+      "modo_de_preparo": [
+        {
+          "titulo": "Refogue",
+          "texto": "Derreta a manteiga e refogue a cebola até dourar."
+        },
+        {
+          "titulo": "Adicione a farinha",
+          "texto": "Junte a farinha de mandioca aos poucos, mexendo sempre até dourar levemente."
+        }
+      ],
+      "tempo_preparo": 5,
+      "tempo_cozimento": 10,
+      "temperatura_forno": null,
+      "rendimento": "4 porções",
+      "dificuldade": "fácil",
+      "tags": [
+        "econômica",
+        "poucos ingredientes",
+        "fim do mês"
+      ]
+    },
+    {
+      "id": 39,
+      "nome": "Pirão simples",
+      "categoria": "Receitas rápidas",
+      "ingredientes": [
+        "farinha de mandioca",
+        "caldo de peixe ou carne",
+        "sal"
+      ],
+      "ingredientes_opcionais": [
+        "cheiro-verde"
+      ],
+      "modo_de_preparo": [
+        {
+          "titulo": "Aqueça o caldo",
+          "texto": "Leve o caldo ao fogo até ferver."
+        },
+        {
+          "titulo": "Engrosse",
+          "texto": "Adicione a farinha aos poucos, mexendo até obter a consistência desejada."
+        }
+      ],
+      "tempo_preparo": 5,
+      "tempo_cozimento": 10,
+      "temperatura_forno": null,
+      "rendimento": "3 porções",
+      "dificuldade": "fácil",
+      "tags": [
+        "econômica",
+        "poucos ingredientes",
+        "fim do mês"
+      ]
+    },
+    {
+      "id": 40,
+      "nome": "Bolo de fubá simples",
+      "categoria": "Bolos",
+      "ingredientes": [
+        "fubá",
+        "farinha de trigo",
+        "ovo",
+        "açúcar",
+        "leite",
+        "óleo",
+        "fermento"
+      ],
+      "ingredientes_opcionais": [
+        "queijo ralado",
+        "erva-doce"
+      ],
+      "modo_de_preparo": [
+        {
+          "titulo": "Bata a massa",
+          "texto": "Bata todos os ingredientes, exceto o fermento, no liquidificador até ficar homogêneo."
+        },
+        {
+          "titulo": "Adicione o fermento",
+          "texto": "Misture o fermento delicadamente com uma colher."
+        },
+        {
+          "titulo": "Asse",
+          "texto": "Despeje em forma untada e leve ao forno preaquecido até dourar."
+        }
+      ],
+      "tempo_preparo": 10,
+      "tempo_cozimento": 40,
+      "temperatura_forno": 180,
+      "rendimento": "8 fatias",
+      "dificuldade": "fácil",
+      "tags": [
+        "econômica",
+        "fim do mês"
+      ]
+    },
+    {
+      "id": 41,
+      "nome": "Bolo de chocolate simples",
+      "categoria": "Bolos",
+      "ingredientes": [
+        "farinha de trigo",
+        "açúcar",
+        "ovo",
+        "óleo",
+        "chocolate em pó",
+        "fermento",
+        "leite"
+      ],
+      "ingredientes_opcionais": [],
+      "modo_de_preparo": [
+        {
+          "titulo": "Bata a massa",
+          "texto": "Bata os ingredientes líquidos com o açúcar e o chocolate em pó."
+        },
+        {
+          "titulo": "Adicione a farinha",
+          "texto": "Junte a farinha e por último o fermento, misturando delicadamente."
+        },
+        {
+          "titulo": "Asse",
+          "texto": "Despeje em forma untada e asse até fazer o teste do palito."
+        }
+      ],
+      "tempo_preparo": 15,
+      "tempo_cozimento": 40,
+      "temperatura_forno": 180,
+      "rendimento": "8 fatias",
+      "dificuldade": "fácil",
+      "tags": [
+        "econômica"
+      ]
+    },
+    {
+      "id": 42,
+      "nome": "Bolo de cenoura com cobertura",
+      "categoria": "Bolos",
+      "ingredientes": [
+        "cenoura",
+        "ovo",
+        "óleo",
+        "açúcar",
+        "farinha de trigo",
+        "fermento",
+        "chocolate em pó",
+        "manteiga"
+      ],
+      "ingredientes_opcionais": [],
+      "modo_de_preparo": [
+        {
+          "titulo": "Bata a massa",
+          "texto": "Bata a cenoura, os ovos, o óleo e o açúcar no liquidificador."
+        },
+        {
+          "titulo": "Misture",
+          "texto": "Transfira para uma tigela, junte a farinha e o fermento e mexa delicadamente."
+        },
+        {
+          "titulo": "Asse",
+          "texto": "Despeje em forma untada e asse até dourar."
+        },
+        {
+          "titulo": "Cobertura",
+          "texto": "Derreta chocolate em pó com manteiga e um pouco de leite, e cubra o bolo ainda quente."
+        }
+      ],
+      "tempo_preparo": 20,
+      "tempo_cozimento": 40,
+      "temperatura_forno": 180,
+      "rendimento": "10 fatias",
+      "dificuldade": "médio",
+      "tags": [
+        "econômica"
+      ]
+    },
+    {
+      "id": 43,
+      "nome": "Bolo de banana simples",
+      "categoria": "Bolos",
+      "ingredientes": [
+        "banana",
+        "farinha de trigo",
+        "açúcar",
+        "ovo",
+        "óleo",
+        "fermento",
+        "canela"
+      ],
+      "ingredientes_opcionais": [],
+      "modo_de_preparo": [
+        {
+          "titulo": "Bata a massa",
+          "texto": "Amasse as bananas e bata com os demais ingredientes líquidos e o açúcar."
+        },
+        {
+          "titulo": "Misture",
+          "texto": "Junte a farinha e o fermento, misturando bem."
+        },
+        {
+          "titulo": "Asse",
+          "texto": "Despeje em forma untada, polvilhe canela e leve ao forno."
+        }
+      ],
+      "tempo_preparo": 15,
+      "tempo_cozimento": 40,
+      "temperatura_forno": 180,
+      "rendimento": "8 fatias",
+      "dificuldade": "fácil",
+      "tags": [
+        "econômica",
+        "receita de aproveitamento",
+        "fim do mês"
+      ]
+    },
+    {
+      "id": 44,
+      "nome": "Bolo de milho simples",
+      "categoria": "Bolos",
+      "ingredientes": [
+        "milho",
+        "leite",
+        "ovo",
+        "açúcar",
+        "farinha de trigo",
+        "óleo",
+        "fermento"
+      ],
+      "ingredientes_opcionais": [
+        "coco ralado"
+      ],
+      "modo_de_preparo": [
+        {
+          "titulo": "Bata a massa",
+          "texto": "Bata todos os ingredientes no liquidificador, exceto o fermento."
+        },
+        {
+          "titulo": "Adicione o fermento",
+          "texto": "Misture o fermento por último."
+        },
+        {
+          "titulo": "Asse",
+          "texto": "Despeje em forma untada e leve ao forno até dourar."
+        }
+      ],
+      "tempo_preparo": 10,
+      "tempo_cozimento": 45,
+      "temperatura_forno": 180,
+      "rendimento": "8 fatias",
+      "dificuldade": "fácil",
+      "tags": [
+        "econômica",
+        "fim do mês"
+      ]
+    },
+    {
+      "id": 45,
+      "nome": "Pão de queijo de liquidificador",
+      "categoria": "Bolos",
+      "ingredientes": [
+        "polvilho",
+        "leite",
+        "óleo",
+        "ovo",
+        "queijo ralado"
+      ],
+      "ingredientes_opcionais": [],
+      "modo_de_preparo": [
+        {
+          "titulo": "Bata a massa",
+          "texto": "Bata todos os ingredientes no liquidificador até ficar homogêneo."
+        },
+        {
+          "titulo": "Asse",
+          "texto": "Despeje em forminhas untadas e leve ao forno preaquecido até dourar."
+        }
+      ],
+      "tempo_preparo": 10,
+      "tempo_cozimento": 30,
+      "temperatura_forno": 200,
+      "rendimento": "20 unidades",
+      "dificuldade": "fácil",
+      "tags": [
+        "econômica"
+      ]
+    },
+    {
+      "id": 46,
+      "nome": "Bolo simples de caneca",
+      "categoria": "Bolos",
+      "ingredientes": [
+        "farinha de trigo",
+        "açúcar",
+        "leite",
+        "óleo",
+        "chocolate em pó",
+        "fermento"
+      ],
+      "ingredientes_opcionais": [],
+      "modo_de_preparo": [
+        {
+          "titulo": "Misture",
+          "texto": "Misture todos os ingredientes diretamente na caneca até ficar homogêneo."
+        },
+        {
+          "titulo": "Aqueça",
+          "texto": "Leve ao micro-ondas por alguns minutos até crescer e firmar."
+        }
+      ],
+      "tempo_preparo": 5,
+      "tempo_cozimento": 3,
+      "temperatura_forno": null,
+      "rendimento": "1 porção",
+      "dificuldade": "fácil",
+      "tags": [
+        "econômica",
+        "poucos ingredientes",
+        "rápida",
+        "fim do mês"
+      ]
+    },
+    {
+      "id": 47,
+      "nome": "Brigadeiro tradicional",
+      "categoria": "Doces",
+      "ingredientes": [
+        "leite condensado",
+        "chocolate em pó",
+        "manteiga"
+      ],
+      "ingredientes_opcionais": [
+        "granulado"
+      ],
+      "modo_de_preparo": [
+        {
+          "titulo": "Cozinhe",
+          "texto": "Leve ao fogo baixo o leite condensado, o chocolate em pó e a manteiga, mexendo sempre."
+        },
+        {
+          "titulo": "Ponto",
+          "texto": "Cozinhe até desgrudar do fundo da panela."
+        },
+        {
+          "titulo": "Modele",
+          "texto": "Deixe esfriar, enrole em bolinhas e passe no granulado."
+        }
+      ],
+      "tempo_preparo": 5,
+      "tempo_cozimento": 15,
+      "temperatura_forno": null,
+      "rendimento": "20 unidades",
+      "dificuldade": "fácil",
+      "tags": [
+        "econômica",
+        "poucos ingredientes",
+        "doces com poucos ingredientes"
+      ]
+    },
+    {
+      "id": 48,
+      "nome": "Pudim de leite condensado",
+      "categoria": "Sobremesas",
+      "ingredientes": [
+        "leite condensado",
+        "leite",
+        "ovo",
+        "açúcar"
+      ],
+      "ingredientes_opcionais": [],
+      "modo_de_preparo": [
+        {
+          "titulo": "Faça a calda",
+          "texto": "Derreta o açúcar em uma forma até formar uma calda dourada, cobrindo o fundo."
+        },
+        {
+          "titulo": "Bata o creme",
+          "texto": "Bata o leite condensado, o leite e os ovos no liquidificador."
+        },
+        {
+          "titulo": "Asse em banho-maria",
+          "texto": "Despeje na forma caramelizada e asse em banho-maria até firmar."
+        }
+      ],
+      "tempo_preparo": 10,
+      "tempo_cozimento": 50,
+      "temperatura_forno": 180,
+      "rendimento": "8 fatias",
+      "dificuldade": "médio",
+      "tags": [
+        "econômica",
+        "doces com poucos ingredientes"
+      ]
+    },
+    {
+      "id": 49,
+      "nome": "Mousse de chocolate simples",
+      "categoria": "Sobremesas",
+      "ingredientes": [
+        "chocolate em pó",
+        "creme de leite",
+        "leite condensado"
+      ],
+      "ingredientes_opcionais": [],
+      "modo_de_preparo": [
+        {
+          "titulo": "Bata",
+          "texto": "Bata todos os ingredientes no liquidificador até ficar homogêneo."
+        },
+        {
+          "titulo": "Gele",
+          "texto": "Distribua em taças e leve à geladeira por algumas horas antes de servir."
+        }
+      ],
+      "tempo_preparo": 10,
+      "tempo_cozimento": 0,
+      "temperatura_forno": null,
+      "rendimento": "4 porções",
+      "dificuldade": "fácil",
+      "tags": [
+        "econômica",
+        "poucos ingredientes",
+        "doces com poucos ingredientes"
+      ]
+    },
+    {
+      "id": 50,
+      "nome": "Pavê de bolacha simples",
+      "categoria": "Sobremesas",
+      "ingredientes": [
+        "bolacha",
+        "leite condensado",
+        "leite",
+        "creme de leite",
+        "chocolate em pó"
+      ],
+      "ingredientes_opcionais": [],
+      "modo_de_preparo": [
+        {
+          "titulo": "Prepare o creme",
+          "texto": "Misture o leite condensado, o leite e o creme de leite."
+        },
+        {
+          "titulo": "Monte",
+          "texto": "Alterne camadas de bolacha umedecida no leite com o creme."
+        },
+        {
+          "titulo": "Finalize",
+          "texto": "Polvilhe chocolate em pó por cima e leve à geladeira antes de servir."
+        }
+      ],
+      "tempo_preparo": 20,
+      "tempo_cozimento": 0,
+      "temperatura_forno": null,
+      "rendimento": "8 porções",
+      "dificuldade": "fácil",
+      "tags": [
+        "econômica",
+        "doces com poucos ingredientes"
+      ]
+    },
+    {
+      "id": 51,
+      "nome": "Doce de leite condensado com coco",
+      "categoria": "Doces",
+      "ingredientes": [
+        "leite condensado",
+        "coco ralado",
+        "manteiga"
+      ],
+      "ingredientes_opcionais": [],
+      "modo_de_preparo": [
+        {
+          "titulo": "Cozinhe",
+          "texto": "Leve ao fogo baixo o leite condensado, a manteiga e metade do coco, mexendo sempre."
+        },
+        {
+          "titulo": "Ponto",
+          "texto": "Cozinhe até desgrudar do fundo da panela."
+        },
+        {
+          "titulo": "Finalize",
+          "texto": "Deixe esfriar, enrole em bolinhas e passe no restante do coco ralado."
+        }
+      ],
+      "tempo_preparo": 5,
+      "tempo_cozimento": 15,
+      "temperatura_forno": null,
+      "rendimento": "20 unidades",
+      "dificuldade": "fácil",
+      "tags": [
+        "econômica",
+        "poucos ingredientes",
+        "doces com poucos ingredientes"
+      ]
+    },
+    {
+      "id": 52,
+      "nome": "Beijinho de coco",
+      "categoria": "Doces",
+      "ingredientes": [
+        "leite condensado",
+        "coco ralado",
+        "manteiga"
+      ],
+      "ingredientes_opcionais": [
+        "cravo"
+      ],
+      "modo_de_preparo": [
+        {
+          "titulo": "Cozinhe",
+          "texto": "Leve ao fogo o leite condensado, o coco ralado e a manteiga, mexendo sempre."
+        },
+        {
+          "titulo": "Ponto",
+          "texto": "Cozinhe até desgrudar do fundo da panela."
+        },
+        {
+          "titulo": "Modele",
+          "texto": "Deixe esfriar, enrole em bolinhas e passe em coco ralado."
+        }
+      ],
+      "tempo_preparo": 5,
+      "tempo_cozimento": 15,
+      "temperatura_forno": null,
+      "rendimento": "20 unidades",
+      "dificuldade": "fácil",
+      "tags": [
+        "econômica",
+        "poucos ingredientes",
+        "doces com poucos ingredientes"
+      ]
+    },
+    {
+      "id": 53,
+      "nome": "Cocada simples",
+      "categoria": "Doces",
+      "ingredientes": [
+        "coco ralado",
+        "açúcar",
+        "leite"
+      ],
+      "ingredientes_opcionais": [],
+      "modo_de_preparo": [
+        {
+          "titulo": "Cozinhe",
+          "texto": "Leve todos os ingredientes ao fogo médio, mexendo sempre."
+        },
+        {
+          "titulo": "Ponto",
+          "texto": "Cozinhe até engrossar e soltar do fundo da panela."
+        },
+        {
+          "titulo": "Finalize",
+          "texto": "Despeje colheradas sobre uma superfície untada e deixe esfriar."
+        }
+      ],
+      "tempo_preparo": 5,
+      "tempo_cozimento": 20,
+      "temperatura_forno": null,
+      "rendimento": "15 unidades",
+      "dificuldade": "fácil",
+      "tags": [
+        "econômica",
+        "poucos ingredientes",
+        "doces com poucos ingredientes",
+        "fim do mês"
+      ]
+    },
+    {
+      "id": 54,
+      "nome": "Arroz doce simples",
+      "categoria": "Sobremesas",
+      "ingredientes": [
+        "arroz",
+        "leite",
+        "açúcar",
+        "canela"
+      ],
+      "ingredientes_opcionais": [
+        "leite condensado"
+      ],
+      "modo_de_preparo": [
+        {
+          "titulo": "Cozinhe o arroz",
+          "texto": "Cozinhe o arroz em água até ficar macio."
+        },
+        {
+          "titulo": "Adicione o leite",
+          "texto": "Junte o leite e o açúcar, cozinhando em fogo baixo até engrossar."
+        },
+        {
+          "titulo": "Finalize",
+          "texto": "Sirva polvilhado com canela."
+        }
+      ],
+      "tempo_preparo": 5,
+      "tempo_cozimento": 25,
+      "temperatura_forno": null,
+      "rendimento": "4 porções",
+      "dificuldade": "fácil",
+      "tags": [
+        "econômica",
+        "fim do mês"
+      ]
+    },
+    {
+      "id": 55,
+      "nome": "Canjica simples",
+      "categoria": "Sobremesas",
+      "ingredientes": [
+        "milho de canjica",
+        "leite",
+        "açúcar",
+        "coco ralado",
+        "canela"
+      ],
+      "ingredientes_opcionais": [
+        "leite condensado"
+      ],
+      "modo_de_preparo": [
+        {
+          "titulo": "Cozinhe o milho",
+          "texto": "Cozinhe o milho de canjica em água até ficar bem macio."
+        },
+        {
+          "titulo": "Adicione os demais ingredientes",
+          "texto": "Junte o leite, o açúcar e o coco ralado, cozinhando até engrossar."
+        },
+        {
+          "titulo": "Finalize",
+          "texto": "Sirva polvilhada com canela."
+        }
+      ],
+      "tempo_preparo": 10,
+      "tempo_cozimento": 40,
+      "temperatura_forno": null,
+      "rendimento": "6 porções",
+      "dificuldade": "fácil",
+      "tags": [
+        "econômica"
+      ]
+    },
+    {
+      "id": 56,
+      "nome": "Banana frita com canela",
+      "categoria": "Sobremesas",
+      "ingredientes": [
+        "banana",
+        "açúcar",
+        "canela",
+        "manteiga"
+      ],
+      "ingredientes_opcionais": [],
+      "modo_de_preparo": [
+        {
+          "titulo": "Corte",
+          "texto": "Corte as bananas ao meio no sentido do comprimento."
+        },
+        {
+          "titulo": "Frite",
+          "texto": "Frite na manteiga até dourar dos dois lados."
+        },
+        {
+          "titulo": "Finalize",
+          "texto": "Polvilhe açúcar e canela e sirva quente."
+        }
+      ],
+      "tempo_preparo": 5,
+      "tempo_cozimento": 10,
+      "temperatura_forno": null,
+      "rendimento": "2 porções",
+      "dificuldade": "fácil",
+      "tags": [
+        "econômica",
+        "poucos ingredientes",
+        "rápida",
+        "fim do mês"
+      ]
+    },
+    {
+      "id": 57,
+      "nome": "Biscoito de polvilho caseiro",
+      "categoria": "Doces",
+      "ingredientes": [
+        "polvilho",
+        "queijo ralado",
+        "ovo",
+        "óleo"
+      ],
+      "ingredientes_opcionais": [],
+      "modo_de_preparo": [
+        {
+          "titulo": "Misture",
+          "texto": "Misture todos os ingredientes até formar uma massa homogênea."
+        },
+        {
+          "titulo": "Modele",
+          "texto": "Faça bolinhas ou biscoitos pequenos."
+        },
+        {
+          "titulo": "Asse",
+          "texto": "Leve ao forno preaquecido até dourar e ficar crocante."
+        }
+      ],
+      "tempo_preparo": 15,
+      "tempo_cozimento": 25,
+      "temperatura_forno": 180,
+      "rendimento": "20 unidades",
+      "dificuldade": "fácil",
+      "tags": [
+        "econômica"
+      ]
+    },
+    {
+      "id": 58,
+      "nome": "Bolo de bolacha gelado",
+      "categoria": "Sobremesas",
+      "ingredientes": [
+        "bolacha",
+        "leite condensado",
+        "leite",
+        "chocolate em pó"
+      ],
+      "ingredientes_opcionais": [
+        "creme de leite"
+      ],
+      "modo_de_preparo": [
+        {
+          "titulo": "Prepare o creme",
+          "texto": "Misture o leite condensado com o chocolate em pó e um pouco de leite."
+        },
+        {
+          "titulo": "Monte",
+          "texto": "Intercale camadas de bolacha umedecida no leite com o creme de chocolate."
+        },
+        {
+          "titulo": "Gele",
+          "texto": "Leve à geladeira por algumas horas antes de servir."
+        }
+      ],
+      "tempo_preparo": 15,
+      "tempo_cozimento": 0,
+      "temperatura_forno": null,
+      "rendimento": "8 porções",
+      "dificuldade": "fácil",
+      "tags": [
+        "econômica",
+        "doces com poucos ingredientes"
+      ]
+    },
+    {
+      "id": 59,
+      "nome": "Sopa de fubá",
+      "categoria": "Econômicas",
+      "ingredientes": [
+        "fubá",
+        "cebola",
+        "alho",
+        "água",
+        "sal"
+      ],
+      "ingredientes_opcionais": [
+        "queijo ralado",
+        "cheiro-verde"
+      ],
+      "modo_de_preparo": [
+        {
+          "titulo": "Refogue",
+          "texto": "Refogue alho e cebola em um fio de óleo."
+        },
+        {
+          "titulo": "Adicione água",
+          "texto": "Junte água e deixe ferver."
+        },
+        {
+          "titulo": "Engrosse",
+          "texto": "Adicione o fubá aos poucos, mexendo sempre até engrossar. Tempere com sal."
+        }
+      ],
+      "tempo_preparo": 5,
+      "tempo_cozimento": 15,
+      "temperatura_forno": null,
+      "rendimento": "3 porções",
+      "dificuldade": "fácil",
+      "tags": [
+        "econômica",
+        "poucos ingredientes",
+        "fim do mês",
+        "receitas de despensa"
+      ]
+    },
+    {
+      "id": 60,
+      "nome": "Macarrão com ovo simples",
+      "categoria": "Econômicas",
+      "ingredientes": [
+        "macarrão",
+        "ovo",
+        "sal",
+        "óleo"
+      ],
+      "ingredientes_opcionais": [
+        "cebola",
+        "queijo ralado"
+      ],
+      "modo_de_preparo": [
+        {
+          "titulo": "Cozinhe a massa",
+          "texto": "Cozinhe o macarrão em água com sal."
+        },
+        {
+          "titulo": "Refogue",
+          "texto": "Em uma frigideira com óleo, adicione a massa escorrida."
+        },
+        {
+          "titulo": "Finalize",
+          "texto": "Quebre os ovos por cima e mexa até cozinhar, temperando com sal."
+        }
+      ],
+      "tempo_preparo": 5,
+      "tempo_cozimento": 15,
+      "temperatura_forno": null,
+      "rendimento": "2 porções",
+      "dificuldade": "fácil",
+      "tags": [
+        "econômica",
+        "poucos ingredientes",
+        "rápida",
+        "fim do mês"
+      ]
+    },
+    {
+      "id": 61,
+      "nome": "Torta de liquidificador simples",
+      "categoria": "Econômicas",
+      "ingredientes": [
+        "farinha de trigo",
+        "ovo",
+        "óleo",
+        "leite",
+        "fermento",
+        "queijo",
+        "presunto"
+      ],
+      "ingredientes_opcionais": [
+        "milho",
+        "molho de tomate"
+      ],
+      "modo_de_preparo": [
+        {
+          "titulo": "Bata a massa",
+          "texto": "Bata a farinha, os ovos, o óleo e o leite no liquidificador."
+        },
+        {
+          "titulo": "Adicione o fermento",
+          "texto": "Misture o fermento delicadamente."
+        },
+        {
+          "titulo": "Monte",
+          "texto": "Despeje metade da massa em uma forma, adicione o recheio e cubra com o restante."
+        },
+        {
+          "titulo": "Asse",
+          "texto": "Leve ao forno preaquecido até dourar."
+        }
+      ],
+      "tempo_preparo": 15,
+      "tempo_cozimento": 35,
+      "temperatura_forno": 200,
+      "rendimento": "6 porções",
+      "dificuldade": "médio",
+      "tags": [
+        "econômica",
+        "fim do mês",
+        "receita de aproveitamento"
+      ]
+    },
+    {
+      "id": 62,
+      "nome": "Sopa de feijão simples",
+      "categoria": "Econômicas",
+      "ingredientes": [
+        "feijão cozido",
+        "cebola",
+        "alho",
+        "água"
+      ],
+      "ingredientes_opcionais": [
+        "bacon",
+        "cheiro-verde"
+      ],
+      "modo_de_preparo": [
+        {
+          "titulo": "Refogue",
+          "texto": "Refogue alho e cebola em um fio de óleo."
+        },
+        {
+          "titulo": "Bata",
+          "texto": "Bata o feijão cozido com um pouco de água até ficar cremoso."
+        },
+        {
+          "titulo": "Cozinhe",
+          "texto": "Junte à panela com o refogado e cozinhe por alguns minutos, ajustando o sal."
+        }
+      ],
+      "tempo_preparo": 10,
+      "tempo_cozimento": 15,
+      "temperatura_forno": null,
+      "rendimento": "3 porções",
+      "dificuldade": "fácil",
+      "tags": [
+        "econômica",
+        "poucos ingredientes",
+        "fim do mês",
+        "receita de aproveitamento"
+      ]
+    },
+    {
+      "id": 63,
+      "nome": "Ovo mexido com farinha",
+      "categoria": "Econômicas",
+      "ingredientes": [
+        "ovo",
+        "farinha de mandioca",
+        "cebola",
+        "sal"
+      ],
+      "ingredientes_opcionais": [
+        "cheiro-verde"
+      ],
+      "modo_de_preparo": [
+        {
+          "titulo": "Refogue",
+          "texto": "Refogue a cebola picada em um fio de óleo."
+        },
+        {
+          "titulo": "Adicione o ovo",
+          "texto": "Junte os ovos batidos e mexa em fogo baixo."
+        },
+        {
+          "titulo": "Finalize",
+          "texto": "Antes de secar totalmente, polvilhe a farinha de mandioca e misture."
+        }
+      ],
+      "tempo_preparo": 5,
+      "tempo_cozimento": 8,
+      "temperatura_forno": null,
+      "rendimento": "1 porção",
+      "dificuldade": "fácil",
+      "tags": [
+        "econômica",
+        "poucos ingredientes",
+        "rápida",
+        "fim do mês"
+      ]
+    },
+    {
+      "id": 64,
+      "nome": "Bolo de fubá sem leite",
+      "categoria": "Econômicas",
+      "ingredientes": [
+        "fubá",
+        "farinha de trigo",
+        "ovo",
+        "açúcar",
+        "óleo",
+        "água",
+        "fermento"
+      ],
+      "ingredientes_opcionais": [],
+      "modo_de_preparo": [
+        {
+          "titulo": "Bata a massa",
+          "texto": "Bata todos os ingredientes, exceto o fermento, até ficar homogêneo."
+        },
+        {
+          "titulo": "Adicione o fermento",
+          "texto": "Misture o fermento delicadamente."
+        },
+        {
+          "titulo": "Asse",
+          "texto": "Despeje em forma untada e leve ao forno até dourar."
+        }
+      ],
+      "tempo_preparo": 10,
+      "tempo_cozimento": 40,
+      "temperatura_forno": 180,
+      "rendimento": "8 fatias",
+      "dificuldade": "fácil",
+      "tags": [
+        "econômica",
+        "fim do mês",
+        "poucos ingredientes"
+      ]
+    },
+    {
+      "id": 65,
+      "nome": "Panqueca de banana simples",
+      "categoria": "Econômicas",
+      "ingredientes": [
+        "banana",
+        "ovo",
+        "farinha de trigo"
+      ],
+      "ingredientes_opcionais": [
+        "canela",
+        "mel"
+      ],
+      "modo_de_preparo": [
+        {
+          "titulo": "Amasse",
+          "texto": "Amasse a banana com o ovo até formar um creme."
+        },
+        {
+          "titulo": "Misture",
+          "texto": "Junte a farinha aos poucos até formar uma massa homogênea."
+        },
+        {
+          "titulo": "Frite",
+          "texto": "Frite porções em frigideira untada até dourar dos dois lados."
+        }
+      ],
+      "tempo_preparo": 10,
+      "tempo_cozimento": 10,
+      "temperatura_forno": null,
+      "rendimento": "2 porções",
+      "dificuldade": "fácil",
+      "tags": [
+        "econômica",
+        "poucos ingredientes",
+        "fim do mês"
+      ]
+    },
+    {
+      "id": 66,
+      "nome": "Creme de milho simples",
+      "categoria": "Econômicas",
+      "ingredientes": [
+        "milho",
+        "leite",
+        "cebola",
+        "manteiga"
+      ],
+      "ingredientes_opcionais": [
+        "queijo ralado"
+      ],
+      "modo_de_preparo": [
+        {
+          "titulo": "Bata",
+          "texto": "Bata o milho com o leite no liquidificador até ficar cremoso."
+        },
+        {
+          "titulo": "Refogue",
+          "texto": "Refogue a cebola na manteiga e junte o creme de milho."
+        },
+        {
+          "titulo": "Cozinhe",
+          "texto": "Cozinhe em fogo baixo até engrossar levemente."
+        }
+      ],
+      "tempo_preparo": 5,
+      "tempo_cozimento": 15,
+      "temperatura_forno": null,
+      "rendimento": "3 porções",
+      "dificuldade": "fácil",
+      "tags": [
+        "econômica",
+        "fim do mês"
+      ]
+    },
+    {
+      "id": 67,
+      "nome": "Arroz com feijão e ovo frito",
+      "categoria": "Econômicas",
+      "ingredientes": [
+        "arroz cozido",
+        "feijão cozido",
+        "ovo",
+        "óleo"
+      ],
+      "ingredientes_opcionais": [],
+      "modo_de_preparo": [
+        {
+          "titulo": "Aqueça",
+          "texto": "Aqueça o arroz e o feijão já cozidos."
+        },
+        {
+          "titulo": "Frite o ovo",
+          "texto": "Frite o ovo em óleo quente até o ponto desejado."
+        },
+        {
+          "titulo": "Sirva",
+          "texto": "Sirva o ovo sobre o arroz e o feijão."
+        }
+      ],
+      "tempo_preparo": 5,
+      "tempo_cozimento": 10,
+      "temperatura_forno": null,
+      "rendimento": "1 porção",
+      "dificuldade": "fácil",
+      "tags": [
+        "econômica",
+        "poucos ingredientes",
+        "rápida",
+        "fim do mês"
+      ]
+    },
+    {
+      "id": 68,
+      "nome": "Farofa de ovo",
+      "categoria": "Econômicas",
+      "ingredientes": [
+        "farinha de mandioca",
+        "ovo",
+        "cebola",
+        "manteiga"
+      ],
+      "ingredientes_opcionais": [
+        "cheiro-verde"
+      ],
+      "modo_de_preparo": [
+        {
+          "titulo": "Refogue",
+          "texto": "Refogue a cebola na manteiga até dourar."
+        },
+        {
+          "titulo": "Adicione o ovo",
+          "texto": "Junte os ovos e mexa até cozinhar em pedaços pequenos."
+        },
+        {
+          "titulo": "Finalize",
+          "texto": "Acrescente a farinha aos poucos, misturando bem."
+        }
+      ],
+      "tempo_preparo": 5,
+      "tempo_cozimento": 10,
+      "temperatura_forno": null,
+      "rendimento": "3 porções",
+      "dificuldade": "fácil",
+      "tags": [
+        "econômica",
+        "poucos ingredientes",
+        "fim do mês"
+      ]
+    },
+    {
+      "id": 69,
+      "nome": "Sopa de macarrão simples",
+      "categoria": "Econômicas",
+      "ingredientes": [
+        "macarrão",
+        "cebola",
+        "alho",
+        "caldo de galinha",
+        "água"
+      ],
+      "ingredientes_opcionais": [
+        "cenoura",
+        "cheiro-verde"
+      ],
+      "modo_de_preparo": [
+        {
+          "titulo": "Refogue",
+          "texto": "Refogue alho e cebola em um fio de óleo."
+        },
+        {
+          "titulo": "Cozinhe",
+          "texto": "Adicione água, o caldo de galinha e deixe ferver."
+        },
+        {
+          "titulo": "Finalize",
+          "texto": "Junte o macarrão e cozinhe até ficar macio."
+        }
+      ],
+      "tempo_preparo": 5,
+      "tempo_cozimento": 15,
+      "temperatura_forno": null,
+      "rendimento": "3 porções",
+      "dificuldade": "fácil",
+      "tags": [
+        "econômica",
+        "poucos ingredientes",
+        "rápida",
+        "fim do mês"
+      ]
+    }
+  ]
+}

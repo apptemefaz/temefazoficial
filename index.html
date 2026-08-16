@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Tem&Faz — Você tem os ingredientes. A gente encontra a receita.</title>
+<meta name="description" content="Diga o que você tem em casa e o Tem&Faz encontra a receita certa para você, sem precisar de internet." />
+<meta name="theme-color" content="#2f3b2a" />
+<link rel="manifest" href="manifest.json" />
+<link rel="icon" href="assets/icons/icon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="assets/icons/icon-192.svg" />
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- ===================== TOPBAR ===================== -->
+<header class="topbar">
+  <div class="topbar__logo" data-nav="inicio">
+    <span class="topbar__logo-tag">TEM<span class="amp">&amp;</span>FAZ</span>
+  </div>
+  <button class="topbar__icon-btn" id="btn-abrir-historico" aria-label="Ver histórico">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+  </button>
+</header>
+
+<main id="app">
+
+  <!-- ===================== TELA: INÍCIO ===================== -->
+  <section class="tela" id="tela-inicio" data-tela>
+    <div class="hero">
+      <p class="hero__eyebrow">receitas com o que você já tem</p>
+      <h1 class="hero__titulo">Você tem os ingredientes.<br/>A gente encontra a receita.</h1>
+      <p class="hero__sub">Sem cadastro, sem internet depois de instalado, sem inventar ingrediente que você não tem.</p>
+    </div>
+
+    <div class="cartao">
+      <label class="cartao__rotulo" for="input-ingrediente">O que você tem em casa?</label>
+      <div class="chip-input" id="chip-input">
+        <input type="text" id="input-ingrediente" placeholder="Ex: arroz, ovo, tomate..." autocomplete="off" />
+        <button class="btn-chip-add" id="btn-add-ingrediente" type="button" aria-label="Adicionar ingrediente">Adicionar</button>
+      </div>
+      <div class="chips" id="lista-chips" aria-live="polite"></div>
+
+      <div class="divisor"><span>ou</span></div>
+
+      <button class="btn-secundario btn-foto" id="btn-abrir-foto" type="button">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 8h3l1.5-2h7L17 8h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1Z"/><circle cx="12" cy="14" r="3.5"/></svg>
+        Enviar foto dos ingredientes
+      </button>
+      <input type="file" id="input-foto" accept="image/*" capture="environment" hidden />
+
+      <div class="foto-preview" id="foto-preview-wrap" hidden>
+        <img id="foto-preview" alt="Prévia da foto enviada" />
+        <label class="cartao__rotulo" for="input-descricao-foto">Agora conte para o Tem&amp;Faz o que aparece na foto</label>
+        <textarea id="input-descricao-foto" rows="2" placeholder="Ex: tem arroz, ovos, tomate, cebola e um pouco de presunto"></textarea>
+        <button class="btn-secundario" id="btn-usar-descricao" type="button">Usar esses ingredientes</button>
+      </div>
+    </div>
+
+    <button class="btn-primario btn-gerar" id="btn-gerar-receita" type="button">GERAR MINHA RECEITA</button>
+
+    <section class="fim-do-mes">
+      <p class="fim-do-mes__titulo">💰 Tá no fim do mês?</p>
+      <p class="fim-do-mes__texto">Veja o que dá para fazer com aqueles ingredientes básicos que ainda estão na cozinha.</p>
+      <button class="btn-outline" id="btn-ver-economicas" type="button">Ver receitas econômicas</button>
+    </section>
+
+    <section class="categorias">
+      <h2 class="secao__titulo">Categorias</h2>
+      <div class="categorias__grid" id="grid-categorias"></div>
+    </section>
+  </section>
+
+  <!-- ===================== TELA: CARREGAMENTO ===================== -->
+  <section class="tela tela-carregamento" id="tela-carregamento" data-tela hidden>
+    <div class="panela" aria-hidden="true">
+      <svg viewBox="0 0 120 100" width="120" height="100">
+        <ellipse cx="60" cy="70" rx="46" ry="14" fill="var(--cor-primaria)"/>
+        <rect x="18" y="40" width="84" height="34" rx="10" fill="var(--cor-primaria-clara)"/>
+        <rect x="4" y="50" width="18" height="7" rx="3.5" fill="var(--cor-primaria)"/>
+        <rect x="98" y="50" width="18" height="7" rx="3.5" fill="var(--cor-primaria)"/>
+        <circle class="bolha bolha-1" cx="45" cy="44" r="4" fill="var(--cor-destaque)"/>
+        <circle class="bolha bolha-2" cx="60" cy="40" r="5" fill="var(--cor-destaque)"/>
+        <circle class="bolha bolha-3" cx="76" cy="44" r="4" fill="var(--cor-destaque)"/>
+      </svg>
+    </div>
+    <p class="carregando__texto" id="texto-carregamento">Analisando seus ingredientes...</p>
+    <div class="carregando__barra"><span></span></div>
+  </section>
+
+  <!-- ===================== TELA: RESULTADOS ===================== -->
+  <section class="tela" id="tela-resultados" data-tela hidden>
+    <button class="btn-voltar" data-voltar="inicio">← Voltar</button>
+    <h2 class="secao__titulo" id="resultados-titulo">Encontramos uma receita para você!</h2>
+    <p class="resultados__sub" id="resultados-sub"></p>
+    <div id="resultados-lista" class="resultados__lista"></div>
+  </section>
+
+  <!-- ===================== TELA: DETALHE DA RECEITA ===================== -->
+  <section class="tela" id="tela-detalhe" data-tela hidden>
+    <button class="btn-voltar" id="btn-voltar-detalhe">← Voltar</button>
+    <article id="detalhe-conteudo"></article>
+  </section>
+
+  <!-- ===================== TELA: FAVORITAS ===================== -->
+  <section class="tela" id="tela-favoritas" data-tela hidden>
+    <button class="btn-voltar" data-voltar="inicio">← Voltar</button>
+    <h2 class="secao__titulo">❤️ Minhas favoritas</h2>
+    <div id="favoritas-lista" class="resultados__lista"></div>
+  </section>
+
+  <!-- ===================== TELA: HISTÓRICO ===================== -->
+  <section class="tela" id="tela-historico" data-tela hidden>
+    <button class="btn-voltar" data-voltar="inicio">← Voltar</button>
+    <h2 class="secao__titulo">Receitas recentes</h2>
+    <div id="historico-lista" class="resultados__lista"></div>
+  </section>
+
+</main>
+
+<nav class="nav-inferior">
+  <button class="nav-inferior__item is-ativo" data-nav="inicio">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 11.5 12 4l8 7.5"/><path d="M6 10v9h12v-9"/></svg>
+    <span>Início</span>
+  </button>
+  <button class="nav-inferior__item" data-nav="favoritas">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 20s-7-4.4-9.3-8.8C1.2 8 2.7 5 6 5c2 0 3.3 1.1 4 2.2C10.7 6.1 12 5 14 5c3.3 0 4.8 3 3.3 6.2C15 15.6 12 20 12 20Z"/></svg>
+    <span>Favoritas</span>
+  </button>
+  <button class="nav-inferior__item" data-nav="historico">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+    <span>Histórico</span>
+  </button>
+</nav>
+
+<template id="tpl-chip">
+  <span class="chip">
+    <span class="chip__texto"></span>
+    <button class="chip__remover" type="button" aria-label="Remover ingrediente">×</button>
+  </span>
+</template>
+
+<script src="js/normalize.js"></script>
+<script src="js/search.js"></script>
+<script src="js/recipes.js"></script>
+<script src="js/favorites.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
